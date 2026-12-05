@@ -154,3 +154,13 @@ Points retenus pour Laïla Shop :
 - Mentions légales : le contact WhatsApp réel est ajouté à la rubrique « Éditeur du site ».
 - Vérifications : `npm run lint` sans avertissement, `npm run build` OK (CSS 34,12 kB, JS 284,47 kB).
 - Prochaine étape : compléter les informations légales définitives (immatriculation, adresse postale, hébergeur), décider de l'hébergement (Netlify/Vercel) et tester le lien WhatsApp sur un vrai téléphone.
+
+### 05/12/2026 — Jour 5 : préparation du déploiement et dépôt GitHub
+
+- Choix de l'hébergement : **Vercel**. Ajout de `vercel.json` (framework Vite, build `npm run build`, sortie `dist`, réécriture SPA vers `index.html`).
+- SEO prêt pour la mise en ligne : titre, description, canonical, Open Graph et Twitter dans `index.html` ; ajout de `public/robots.txt` ; favicon aligné sur la palette rose poudré.
+- Mentions légales ajustées au contexte de Dakar : immatriculation (NINEA/RCCM) indiquée **« en cours »**, hébergeur renseigné (**Vercel Inc.**), date de mise à jour au 5 décembre 2026.
+- `README.md` réécrit (stack, scripts, déploiement Vercel, points à finaliser) et ajout du script `npm run deploy` (`vercel --prod`).
+- Création du dépôt Git et publication sur GitHub : **https://github.com/baidyrassoul/laila-shop** (public, branche `main`).
+- Vérifications : `npm run lint` OK, `npm run build` OK (index 1,95 kB, CSS 34,12 kB, JS 284,47 kB).
+- Blocage : le déploiement Vercel nécessite une authentification (`vercel login` ou un token) ; à lancer ensuite via `npm run deploy`.
