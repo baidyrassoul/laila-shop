@@ -164,3 +164,12 @@ Points retenus pour Laïla Shop :
 - Création du dépôt Git et publication sur GitHub : **https://github.com/baidyrassoul/laila-shop** (public, branche `main`).
 - Vérifications : `npm run lint` OK, `npm run build` OK (index 1,95 kB, CSS 34,12 kB, JS 284,47 kB).
 - Blocage : le déploiement Vercel nécessite une authentification (`vercel login` ou un token) ; à lancer ensuite via `npm run deploy`.
+
+### 05/12/2026 — Jour 5 (suite) : mise en ligne sur Vercel
+
+- Déploiement en production effectué sur Vercel, projet `laila-shop` (team `agro-sen`).
+- **URL en ligne : https://laila-shop.vercel.app** (alias de production ; déploiement initial `laila-shop-f8so7gicg-agro-sen.vercel.app`).
+- Dépôt GitHub connecté à Vercel : chaque `git push` sur `main` redéploiera automatiquement.
+- Vérifications en ligne : HTML (titre, canonical, Open Graph) correct, assets JS/CSS/favicon/robots en HTTP 200, numéro WhatsApp `221786832453` et lien `wa.me` présents dans le bundle.
+- Canonical et `og:url` alignés sur `https://laila-shop.vercel.app/`.
+- Reste à faire : tester le tunnel et le bouton WhatsApp sur un vrai téléphone, puis renseigner NINEA/RCCM et l'adresse postale quand disponibles.

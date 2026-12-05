@@ -4,6 +4,8 @@ Boutique de mode féminine à Dakar — robes, manteaux et accessoires en petite
 Application **React + Vite**, sans back-end : les produits sont en local et la commande
 est confirmée via **WhatsApp**.
 
+**En ligne : https://laila-shop.vercel.app**
+
 ## Stack
 
 - React 19 + Vite 8
